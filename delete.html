@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SK Library | Delete Book</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #e74c3c;
+      --bg-light: #f0f6ff;
+      --card-bg: #ffffffcc;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+      --input-border: #ddd;
+      --text-dark: #2c3e50;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #dbe9ff, #f0f6ff);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .delete-card {
+      background: var(--card-bg);
+      backdrop-filter: blur(10px);
+      padding: 40px 35px;
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      max-width: 420px;
+      width: 100%;
+      animation: fadeIn 0.6s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .delete-card h2 {
+      color: var(--text-dark);
+      font-size: 24px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .delete-card input[type="text"] {
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      border: 1px solid var(--input-border);
+      font-size: 15px;
+      background: #f9fbff;
+      transition: all 0.3s ease;
+    }
+
+    .delete-card input:focus {
+      border-color: var(--primary);
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.2);
+    }
+
+    .delete-card button {
+      width: 100%;
+      padding: 14px;
+      background-color: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    .delete-card button:hover {
+      background-color: #c0392b;
+      transform: scale(1.02);
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 13px;
+      text-align: center;
+      color: #888;
+    }
+
+    @media (max-width: 500px) {
+      .delete-card {
+        padding: 30px 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="delete-card">
+    <h2>📕 Delete a Book</h2>
+    <form action="delete" method="post">
+      <input type="text" name="id" placeholder="Enter Book ID to delete" required />
+      <button type="submit">Delete Book</button>
+    </form>
+    <div class="footer">© 2025 SK Library</div>
+  </div>
+</body>
+</html>

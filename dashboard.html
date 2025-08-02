@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SK Library | Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #4A90E2;
+      --secondary: #8e44ad;
+      --danger: #e74c3c;
+      --light: #ecf0f1;
+      --dark: #2c3e50;
+      --glass: rgba(255, 255, 255, 0.15);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #c2e9fb, #a1c4fd);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .dashboard {
+      background: var(--glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: 20px;
+      padding: 50px 40px;
+      width: 100%;
+      max-width: 500px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15);
+      text-align: center;
+      animation: fadeIn 0.8s ease;
+    }
+
+    h1 {
+      font-size: 32px;
+      color: var(--dark);
+      margin-bottom: 30px;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .btn {
+      padding: 15px;
+      border: none;
+      border-radius: 14px;
+      font-size: 16px;
+      font-weight: 600;
+      color: #fff;
+      text-decoration: none;
+      transition: all 0.3s ease-in-out;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    }
+
+    .btn.add {
+      background: linear-gradient(to right, #4A90E2, #6BB9F0);
+    }
+
+    .btn.view {
+      background: linear-gradient(to right, #27ae60, #2ecc71);
+    }
+
+    .btn.delete {
+      background: linear-gradient(to right, #f39c12, #f1c40f);
+    }
+
+    .btn.logout {
+      background: linear-gradient(to right, #e74c3c, #c0392b);
+    }
+
+    .btn:hover {
+      transform: scale(1.03) translateY(-2px);
+      opacity: 0.95;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (min-width: 600px) {
+      .btn-group {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+      }
+      .btn {
+        flex: 1 1 48%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="dashboard">
+    <h1>📚 Welcome to SK Library</h1>
+    <div class="btn-group">
+      <a href="add.html" class="btn add">➕ Add Book</a>
+      <a href="view.jsp" class="btn view">📖 View Books</a>
+      <a href="delete.html" class="btn delete">❌ Delete Book</a>
+      <a href="login.html" class="btn logout">🚪 Logout</a>
+    </div>
+  </div>
+</body>
+</html>
